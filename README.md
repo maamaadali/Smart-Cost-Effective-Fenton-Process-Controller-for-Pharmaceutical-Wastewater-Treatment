@@ -3,7 +3,7 @@ Real-time kinetic simulation and cost-effective optimization of the Fenton Advan
 # Smart Cost-Effective Fenton Process Controller for Pharmaceutical Wastewater Treatment
 
 [![Live Demo](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Simulation-blue)](https://huggingface.co/spaces/maamaadali/fenton-app)
-![MATLAB](https://img.shields.io/badge/MATLAB-R2023b+-orange)
+![MATLAB](https://img.shields.io/badge/MATLAB-R20204a+-orange)
 ![Process](https://img.shields.io/badge/AOP-Fenton%20Oxidation-green)
 
 A real-time kinetic simulation and economic optimization framework designed to remove **Amoxicillin** from industrial pharmaceutical wastewater using the **Advanced Oxidation Process (Fenton: $H_2O_2 / Fe^{2+}$)** in a batch reactor.
